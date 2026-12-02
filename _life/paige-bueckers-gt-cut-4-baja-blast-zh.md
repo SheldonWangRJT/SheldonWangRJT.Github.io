@@ -100,3 +100,4 @@ House of Heat 对同一平台的概括——全长 Air Zoom Strobel、轻量泡�
 最后的想法就是这双鞋自己说出的那句。过去十年，这个行业的致敬配色一直在追授权——Logo、联名、法务部——仿佛辨识度必须花钱买。Bueckers 和 Nike 刚刚在假日档期的最顶端发了一个反例：一双没有任何授权标记的鞋，一代人认出它的速度比大多数官方联名还快。颜色从来就是品牌本身。她只是恰好成了那个让颜色有了意义的球员。
 
 *来源：Nike newsroom《The Nike G.T. Cut 4 Delivers Ultimate Court Feel for the Next Generation of Hoopers》（ZoomX 3.0 抽屉、抛物线 Zoom Strobel、RBR-X、Cushlon 载体、生成式抓地、外骨骼鞋面、Bueckers 全明星周末首穿、Ross Klein 引言）；Nice Kicks（发售日期、200 美元、官方图片）；Sneaker Files，2026 年 12 月 1 日（货号 IX2113-300、配色、设计细节、Nike/DSG 渠道、非官方联名 FAQ、“Shirley Buckets” 前作）；House of Heat（Zoom Strobel / 抽屉平台概括、12 月 2 日发售）；Sole Retriever（unisex 尺码、后跟 buckets Logo、Shirley Temple PE 与佳得乐背景）；stupidDOPE，2026 年 12 月（灵感配色分析、配色读解、非授权路线论证）；RunRepeat 对 G.T. Cut 4 的实验室评测（26.1/20.9mm 堆高、5.2mm 落差、前掌 79.4% 能量回馈、27.3/51.1 AC 硬度、91.3mm 鞋宽、无抗扭片批评）；The Hoops Geek 专家共识（八篇评测汇总：缓震 9.4、抓地 8.3、合脚 5.2、材料 5.6）。平台性能数据描述的是 G.T. Cut 4 整体、非本配色专属；本文不是我们自己的上场实测。价格为 2026 年 12 月 2 日 snapshot，subject to change。*
+
